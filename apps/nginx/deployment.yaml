@@ -16,6 +16,6 @@ spec:
     spec:
       containers:
       - name: nginx
-        image: nginx:alpine   # Change this later to test sync
+        image: nginx:latest   # Change this later to test sync
         ports:
         - containerPort: 80
